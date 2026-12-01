@@ -37,6 +37,22 @@ sections:
         <div class="container px-4 sm:px-6 mx-auto max-w-3xl py-2">
           <ol class="space-y-3 list-none p-0">
             <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Dec 2026</span>
+              <div class="flex-1 leading-snug">Two workshop papers at NeurIPS 2026 in Paris: <a href="/events/2026-neurips-prigm-latent-cycle-phase/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">latent cycle phase for conditional diffusion</a> and <a href="/events/2026-neurips-ts-limits-structure-as-context/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">probabilistic diffusion for time-series restoration</a>.</div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Oct 2026</span>
+              <div class="flex-1 leading-snug"><a href="/awards/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">Top Reviewer Distinction</a> at NeurIPS 2026.</div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Oct 2026</span>
+              <div class="flex-1 leading-snug">Invited talk at the <a href="/events/2026-oxford-imperial-generative-multimodal/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">University of Oxford and Imperial College London</a> on generative modelling, representation learning, and multimodal fusion in medicine.</div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Sep 2026</span>
+              <div class="flex-1 leading-snug">Best Oral Presentation in AI for Electrophysiology at the <a href="/events/2026-esc-dcai-pwave-phenotyping/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">ESC Digital Health &amp; AI Summit</a> in Basel.</div>
+            </li>
+            <li class="flex gap-3 items-baseline">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">May 2026</span>
               <div class="flex-1 leading-snug">Invited talk at <a href="/events/2026-harvard-medical-school-generative-ai/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">Harvard Medical School</a> on generative AI and the physiology of cardiac time series.</div>
             </li>
@@ -47,18 +63,6 @@ sections:
             <li class="flex gap-3 items-baseline">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Nov 2025</span>
               <div class="flex-1 leading-snug">Awarded the <a href="/awards/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">Paul Dudley White International Scholar Award</a> by the American Heart Association.</div>
-            </li>
-            <li class="flex gap-3 items-baseline">
-              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Nov 2025</span>
-              <div class="flex-1 leading-snug">Best Oral Presentation in Multimodal AI &amp; Foundational Models at the <a href="/events/2025-esc-dcai-contrastive-ecg-mri/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">ESC Digital Health &amp; AI Summit</a>.</div>
-            </li>
-            <li class="flex gap-3 items-baseline">
-              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Sep 2025</span>
-              <div class="flex-1 leading-snug"><a href="/events/2025-cinc-swissbeatsnet/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">SwissBeatsNet</a> wins the Best Oral Presentation Award, Physionet Challenge 2025, at IEEE Computing in Cardiology.</div>
-            </li>
-            <li class="flex gap-3 items-baseline">
-              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Sep 2024</span>
-              <div class="flex-1 leading-snug"><a href="/awards/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">Clinical Translation Award</a> at IEEE Computing in Cardiology.</div>
             </li>
           </ol>
         </div>
@@ -85,7 +89,8 @@ sections:
       text: |-
         <div class="container px-4 sm:px-6 mx-auto max-w-3xl py-2">
           <p class="mt-2 leading-relaxed">As a PhD candidate at the Institute of Machine Learning at
-          ETH Zurich, I apply machine learning and signal processing to cardiology.</p>
+          ETH Zurich, I apply machine learning and signal processing to cardiology, with a research
+          appointment at Stanford Medicine and previously at MIT and Harvard Medical School.</p>
           <div class="hb-pillars">
             <div class="hb-pillar hb-pillar--ml">
               <h3 class="hb-pillar-label">Machine Learning</h3>
@@ -171,6 +176,7 @@ sections:
       title: ''
       text: |
         <div class="container px-4 sm:px-6 mx-auto max-w-3xl">
+          <p class="mt-2 text-sm text-slate-500 dark:text-slate-400"><span class="author-equal">*</span>Equal contribution</p>
           <p class="mt-2 text-sm"><a href="/publications/" class="text-primary-600 dark:text-primary-400 hover:underline">See all publications →</a></p>
         </div>
     design:
@@ -189,6 +195,20 @@ sections:
         <div class="container px-4 sm:px-6 mx-auto max-w-3xl"><h2 class="bbloxh2 hb-section-title text-3xl font-bold tracking-tight">Selected Awards</h2></div>
         <div class="container px-4 sm:px-6 mx-auto max-w-3xl py-2">
           <ol class="space-y-3 list-none p-0">
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2026</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation in AI for Electrophysiology</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">European Society of Cardiology — Digital Health &amp; AI Summit, Basel</div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2026</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Top Reviewer Distinction</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Conference on Neural Information Processing Systems (NeurIPS)</div>
+              </div>
+            </li>
             <li class="flex gap-3 items-baseline">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2026</span>
               <div class="flex-1">

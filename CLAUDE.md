@@ -63,7 +63,7 @@ that section visually after any module/Hugo upgrade.
   titles, dates, venues. If unverifiable, ask or leave out.
 - Monetary amounts only on the two major fellowships ("la Caixa" $100,000;
   Rafael del Pino €48,000).
-- Spellings: PhysCade Inc., SWiiFT Inc., Universidad Carlos III de Madrid.
+- Spellings: Physcade Inc., SWiiFT Inc., Universidad Carlos III de Madrid.
 - Git: commit locally; push only when the owner explicitly says so.
 - Always verify the build before finishing: `hugo --minify --destination /tmp/<unique>`.
 - Never add `publications.bib` at the repo root (triggers an import workflow PR).

@@ -397,6 +397,18 @@ h3.text-xl, h3.text-2xl {
   color: inherit;
 }
 
+/* Equal-contribution asterisk: superscript, muted, CV-style. */
+.author-equal {
+  font-size: 0.75em;
+  vertical-align: super;
+  line-height: 0;
+  color: rgb(100 116 139);      /* slate-500 */
+  margin-left: 0.05em;
+}
+.dark .author-equal {
+  color: rgb(148 163 184);      /* slate-400 */
+}
+
 /* Bold the site owner's name wherever it appears in author lists. */
 a[href*="/author/me/"],
 a[href*="/authors/me/"],

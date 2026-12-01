@@ -8,25 +8,28 @@ name:
 postnominals:
   - MSc
   - MEng
-role: '<span class="hb-role-stack"><a href="https://mds.inf.ethz.ch/team/detail/samuel-ruiperez-campillo" target="_blank" rel="noopener" class="hb-role-line">PhD Candidate <span class="hb-role-aff">at ETH Zurich</span></a><a href="https://edelmanlab.mit.edu/samuel-ruiperez-campillo-2/" target="_blank" rel="noopener" class="hb-role-line">Research Fellow <span class="hb-role-aff">at MIT</span></a></span>'
+role: '<span class="hb-role-stack"><a href="https://mds.inf.ethz.ch/team/detail/samuel-ruiperez-campillo" target="_blank" rel="noopener" class="hb-role-line">PhD Candidate <span class="hb-role-aff">at ETH Zurich</span></a><span class="hb-role-line">Research Scientist Consultant <span class="hb-role-aff">at Stanford Medicine</span></span></span>'
 bio: |
-  Samuel Ruipérez-Campillo is an engineer and PhD candidate in Computer Science
-  at the Institute of Machine Learning, ETH Zurich, where his research focuses
-  on machine learning for cardiology. He is currently a visiting research fellow
-  at MIT's Institute for Medical Engineering and Science and Harvard Medical
-  School. Previously, he completed an MSc at ETH Zurich and an MEng at UC
-  Berkeley, worked at Stanford under Prof. Sanjiv Narayan, joined PhysCade Inc.,
-  a Stanford spin-off developing AI for electrophysiology, as its third
-  employee, and founded SWiiFT Inc., a Berkeley SkyDeck startup. His studies have
-  been fully funded by several competitive fellowships, including the "la Caixa"
-  Fellowship, the Rafael del Pino Fellowship, and the UC Berkeley Fung Institute
-  Fellowship.
+  Samuel Ruipérez-Campillo is a biomedical engineer by training and a PhD
+  candidate in Computer Science at ETH Zurich's Institute of Machine Learning
+  (Medical Data Science Group), with previous research appointments at Stanford
+  Medicine, UC Berkeley Engineering, and MIT IMES. His research develops the
+  mathematical and computational foundations of generative AI for physiological
+  inference and medical experimentation, bridging methodological advances in
+  machine learning with biological discovery and clinical translation. His
+  work, primarily grounded in cardiovascular medicine, has resulted in around
+  40 journal articles and full-length machine learning conference papers, a
+  granted U.S. patent, and contributions to an FDA-cleared medical technology.
+  He is currently a Research Associate at the Swiss AI Center, a Research
+  Scientist Consultant at Stanford University, and a Machine Learning
+  Consultant at Physcade Inc. Alongside his research, he has taught ML and
+  bioengineering courses at ETH Zurich and supervised 15 graduate students.
 
 affiliations: []
 
 links:
   - icon: at-symbol
-    url: mailto:samuel.ruiperezcampillo@inf.ethz.ch
+    url: mailto:sruiperez@ethz.ch
     label: Email
   - icon: brands/github
     url: https://github.com/SamuelRuiperezCampillo
@@ -51,14 +54,22 @@ education:
   - degree: PhD in Computer Science
     institution: ETH Zurich
     institution_url: https://mds.inf.ethz.ch/team/detail/samuel-ruiperez-campillo
-    year: "2024–"
+    year: "2024–2027"
     start: 2024-01-01
     summary: |
-      Institute of Machine Learning, Medical Data Science Group. Research on
-      Generative AI, Explainable AI, and Machine Learning in Medicine. Research
-      Associate at the Swiss AI Center and member of the Swiss AI Initiative,
-      with research stays at MIT and Harvard Medical School.
-  - degree: MEng in Computational Bioengineering
+      Expected 2027. Institute of Machine Learning, Medical Data Science Group;
+      member of the Swiss AI Center and Swiss AI Initiative. Visiting
+      fellowship at MIT Engineering (IMES). Focus on Generative AI, Explainable
+      AI, and Machine Learning in Medicine and Cardiology.
+  - degree: Graduate Certificate in Applied Data Science
+    institution: UC Berkeley
+    year: "2022–2023"
+    start: 2022-08-01
+    end: 2023-05-31
+    summary: |
+      GPA 4.0 / 4.0. Focus on Data Science, optimization, ML, and ML for
+      Healthcare.
+  - degree: MEng in Bioinformatics & Computational Bioengineering
     institution: UC Berkeley
     year: "2022–2023"
     start: 2022-08-01
@@ -67,7 +78,7 @@ education:
       GPA 4.0 / 4.0 (top 1%). Master's thesis on Deep Learning in
       Bioinformatics; research project at Stanford on AI and Signal Theory in
       Cardiology.
-  - degree: MSc in Bioelectronics
+  - degree: MSc in Biomedical Engineering
     institution: ETH Zurich
     year: "2020–2022"
     start: 2020-09-01
@@ -87,13 +98,14 @@ education:
       Biophysics and Tissue Engineering.
 
 experience:
-  - role: Research Fellow
-    org: MIT (Harvard-MIT Biomedical Engineering Center)
+  - role: Visiting Research Fellow
+    org: Massachusetts Institute of Technology
     start: 2026-02-01
     end: 2026-07-31
     summary: |
-      Visiting research fellow working on Digital Health and AI for
-      Cardiovascular Care.
+      Research fellow visiting at the Harvard-MIT Biomedical Engineering
+      Center. Work on Digital Health and Generative AI for Cardiovascular
+      Care.
   - role: Research Associate
     org: Swiss AI Center
     start: 2024-02-01
@@ -102,7 +114,7 @@ experience:
       associated with the PhD position at the Institute of Machine Learning,
       ETH Zurich.
   - role: Machine Learning Consultant
-    org: PhysCade Inc.
+    org: Physcade Inc.
     start: 2024-02-01
     summary: |
       Consulting for the software team of a multi-million-dollar funded
@@ -111,7 +123,6 @@ experience:
   - role: Research Scientist Consultant
     org: Stanford University
     start: 2024-02-01
-    end: 2025-09-30
     summary: |
       Computational Arrhythmia Research Lab, Falk Cardiovascular Research
       Center, Stanford Medicine. Machine learning for electrophysiology.
@@ -123,7 +134,7 @@ experience:
       Computational Arrhythmia Research Lab, Falk Cardiovascular Research
       Center, Stanford Medicine. Machine learning for electrophysiology.
   - role: Machine Learning Engineer
-    org: PhysCade Inc.
+    org: Physcade Inc.
     start: 2022-06-01
     end: 2024-02-29
     summary: |
@@ -151,7 +162,7 @@ experience:
     summary: |
       Generative models for health at the Institute of Machine Learning.
   - role: Graduate Student Researcher
-    org: ETH Zurich
+    org: ETH Zurich & University of Zurich
     start: 2021-01-01
     end: 2021-07-31
     summary: |
@@ -163,7 +174,7 @@ experience:
     end: 2020-08-31
     summary: |
       Bio-signal processing at the ITACA Institute of Electrical Engineering.
-  - role: Research Fellow
+  - role: National (Spain) Research Fellow
     org: Universidad Carlos III de Madrid
     start: 2019-09-01
     end: 2020-08-31

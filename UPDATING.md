@@ -102,7 +102,7 @@ build as a check without deploying.
 
 ## Naming standards
 
-- PhysCade Inc. (capital C), SWiiFT Inc., Universidad Carlos III de Madrid.
+- Physcade Inc. (lowercase c — per the owner's CV), SWiiFT Inc., Universidad Carlos III de Madrid.
 - Venue names: use the canonical `event_name` spellings listed in recipe (b).
 - Journal names in `publication:` exactly as the journal styles itself, in `*italics*`.
 

@@ -19,11 +19,32 @@ sections:
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2026</span>
               <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation in AI for Electrophysiology</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">European Society of Cardiology (DCAI), Basel</div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2026</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Top Reviewer Distinction</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">40th Conference on Neural Information Processing Systems (NeurIPS)</div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2026</span>
+              <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Editor-in-Chief's Featured Article of the Month</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
                   <a href="https://doi.org/10.1161/CIRCEP.125.014061" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Circulation: Arrhythmia and Electrophysiology</a>
                   — for "The Impact of Catheter Configuration on the Mapping of Atrial Fibrillation"
                 </div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2026</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Top 8% of All Submitted Papers</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Medical Imaging with Deep Learning (MIDL) — Oral</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
@@ -57,6 +78,13 @@ sections:
                   <a href="https://doi.org/10.1161/CIRCEP.124.012860" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Circulation: Arrhythmia and Electrophysiology</a>
                   — for "Comparing Phenotypes for Acute and Long-Term Response to AF Ablation Using Machine Learning"
                 </div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2025</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Top 9% of All Submitted Papers</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Medical Image Computing and Computer Assisted Intervention (MICCAI)</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
@@ -148,8 +176,8 @@ sections:
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2020</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Engineering Faculty Distinction</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">One of the top 8 records (top &lt; 1%) at the Engineering Faculty, Universidad Carlos III de Madrid</div>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Engineering School Distinction</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">One of the top 8 records (top &lt; 0.1%) at Universidad Carlos III de Madrid</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
@@ -183,7 +211,7 @@ sections:
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2017</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Honour Distinction and Grant</span>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Honour Distinction and University Fellowship</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Pre-University academic performance</div>
               </div>
             </li>
