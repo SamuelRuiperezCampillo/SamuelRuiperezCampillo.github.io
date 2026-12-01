@@ -10,6 +10,16 @@ authors:
 - "J. Millet"
 - "F. Castells"
 - "P. D. Lambiase"
+author_notes:
+- "Equal contribution"
+- "Equal contribution"
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
 date: "2025-05-01T00:00:00Z"
 publishDate: "2025-05-01T00:00:00Z"
 publication_types: ["article-journal"]

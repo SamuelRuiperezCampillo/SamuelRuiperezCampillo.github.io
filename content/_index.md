@@ -176,7 +176,7 @@ sections:
       title: ''
       text: |
         <div class="container px-4 sm:px-6 mx-auto max-w-3xl">
-          <p class="mt-2 text-sm text-slate-500 dark:text-slate-400"><span class="author-equal">*</span>Equal contribution</p>
+          <p class="mt-2 text-sm text-slate-500 dark:text-slate-400"><span class="author-equal">*</span>Co-first authors</p>
           <p class="mt-2 text-sm"><a href="/publications/" class="text-primary-600 dark:text-primary-400 hover:underline">See all publications →</a></p>
         </div>
     design:
