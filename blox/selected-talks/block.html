@@ -1,4 +1,7 @@
-{{/* Selected Talks - featured events in one reverse-chronological list. */}}
+{{/* Selected Talks - two subsections mirroring the CV: all invited talks,
+     then a featured selection of scientific conference talks. Each entry
+     shows Month Year in the gutter and a 'City, Country' location; awards
+     render as wine badges with the award title. */}}
 
 {{ $block := .wcBlock }}
 {{ $content := $block.content }}
@@ -6,36 +9,55 @@
 
 {{ $title := index $content "title" | default "Selected Talks" }}
 
-{{ $featured := where (where site.Pages "Section" "events") "Params.featured" true }}
-{{ $featured = sort $featured "Date" "desc" }}
+{{ $events := where site.Pages "Section" "events" }}
+{{ $invited := where $events "Params.talk_type" "invited" }}
+{{ $invited = sort $invited "Date" "desc" }}
+{{ $conference := where (where $events "Params.talk_type" "!=" "invited") "Params.featured" true }}
+{{ $conference = sort $conference "Date" "desc" }}
 
 <div class="container mx-auto max-w-3xl w-full px-4 sm:px-6">
   <h2 class="bbloxh2 hb-section-title text-3xl font-bold tracking-tight">{{ $title }}</h2>
 </div>
 
-<div class="mt-4 container mx-auto max-w-3xl w-full px-4 sm:px-6">
+<div class="mt-6 container mx-auto max-w-3xl w-full px-4 sm:px-6">
 
-  {{ if gt (len $featured) 0 }}
-    <ol class="mt-3 space-y-3 list-none p-0">
-      {{ range $featured }}
-        {{ $year := "" }}{{ with .Date }}{{ $year = .Format "2006" }}{{ end }}
-        <li class="flex gap-3 items-baseline">
-          <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">{{ $year }}</span>
-          <div class="flex-1">
-            <a href="{{ .RelPermalink }}" class="text-slate-900 dark:text-slate-100 hover:text-primary-600 dark:hover:text-primary-400 font-medium leading-snug">{{ .Title }}</a>
-            {{ $meta := slice }}
-            {{ with .Params.event_name }}{{ $meta = $meta | append . }}{{ end }}
-            {{ with .Params.location }}{{ $meta = $meta | append . }}{{ end }}
-            {{ if eq .Params.talk_type "invited" }}{{ $meta = $meta | append "Invited talk" }}{{ end }}
-            {{ if $meta }}<div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">{{ delimit $meta "; " }}</div>{{ end }}
-          </div>
-        </li>
-      {{ end }}
-    </ol>
+  {{ if gt (len $invited) 0 }}
+    <h3 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Invited Talks</h3>
+    {{ partial "selected-talks-list.html" $invited }}
   {{ end }}
 
-  <p class="mt-6 text-sm">
+  {{ if gt (len $conference) 0 }}
+    <h3 class="mt-10 hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Scientific Conference Talks</h3>
+    {{ partial "selected-talks-list.html" $conference }}
+  {{ end }}
+
+  <p class="mt-8 text-sm">
     <a href="/events/" class="text-primary-600 dark:text-primary-400 hover:underline">See all talks →</a>
   </p>
 
 </div>
+
+{{ define "partials/selected-talks-list.html" }}
+  <ol class="mt-4 space-y-3 list-none p-0">
+    {{ range . }}
+      {{ $date := "" }}{{ with .Date }}{{ $date = .Format "Jan 2006" }}{{ end }}
+      <li class="flex gap-4 items-baseline">
+        <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">{{ $date }}</span>
+        <div class="flex-1">
+          <a href="{{ .RelPermalink }}" class="text-slate-900 dark:text-slate-100 hover:text-primary-600 dark:hover:text-primary-400 font-medium leading-snug">{{ .Title }}</a>
+          {{ $meta := slice }}
+          {{ with .Params.event_name }}{{ $meta = $meta | append . }}{{ end }}
+          {{ with .Params.location }}{{ $meta = $meta | append . }}{{ end }}
+          {{ if $meta }}<div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">{{ delimit $meta "; " }}</div>{{ end }}
+          {{ with .Params.awards }}
+            <div class="mt-1 flex flex-wrap gap-1.5">
+              {{ range . }}
+                <span class="hb-badge">{{ if reflect.IsMap . }}{{ .title }}{{ else }}{{ . }}{{ end }}</span>
+              {{ end }}
+            </div>
+          {{ end }}
+        </div>
+      </li>
+    {{ end }}
+  </ol>
+{{ end }}

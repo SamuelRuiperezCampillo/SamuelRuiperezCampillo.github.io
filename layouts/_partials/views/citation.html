@@ -10,6 +10,19 @@
 {{ $types := $item.Params.publication_types | default slice }}
 {{ $is_preprint := and (in $types "preprint") (not $item.Params.publication) }}
 
+{{/* Link targets from hugoblox.ids (doi + arxiv), rendered as small buttons
+     alongside any front-matter links. An arXiv DOI is labelled "arXiv". */}}
+{{ $doi := "" }}
+{{ $arxiv := "" }}
+{{ with $item.Params.hugoblox }}{{ with .ids }}
+  {{ with .doi }}{{ $doi = printf "%v" . }}{{ end }}
+  {{ with .arxiv }}{{ $arxiv = printf "%v" . }}{{ end }}
+{{ end }}{{ end }}
+{{ $doi_is_arxiv := and $doi (hasPrefix (lower $doi) "10.48550/arxiv") }}
+{{ $doi_label := cond $doi_is_arxiv "arXiv" "DOI" }}
+{{ $has_arxiv_link := false }}
+{{ range $item.Params.links }}{{ if eq (lower (.name | default "")) "arxiv" }}{{ $has_arxiv_link = true }}{{ end }}{{ end }}
+
 <div class="pub-list-item view-citation text-[0.95rem] leading-relaxed text-slate-600 dark:text-slate-400">
 
   {{/* APA Style */}}
@@ -28,9 +41,23 @@
     <span>arXiv preprint; Under review</span>.
   {{ end }}
 
-  {{ if $has_attachments }}
-  <div class="flex flex-wrap space-x-3">
-    {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+  {{ if or $doi $arxiv $item.Params.links $has_attachments }}
+  <div class="mt-2 flex flex-wrap items-center gap-2">
+    {{ with $doi }}
+    <a href="https://doi.org/{{ . }}" target="_blank" rel="noopener"
+       class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">{{ $doi_label }}</a>
+    {{ end }}
+    {{ if and $arxiv (not $doi_is_arxiv) (not $has_arxiv_link) }}
+    <a href="https://arxiv.org/abs/{{ $arxiv }}" target="_blank" rel="noopener"
+       class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">arXiv</a>
+    {{ end }}
+    {{ range $item.Params.links }}
+      {{ $name := .name | default .url }}
+      {{ with .url }}
+      <a href="{{ . }}" target="_blank" rel="noopener"
+         class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">{{ $name }}</a>
+      {{ end }}
+    {{ end }}
   </div>
   {{ end }}
 
@@ -50,9 +77,23 @@
   {{ end }}
   <span class="tabular-nums">{{- $year -}}</span>.
 
-  {{ if $has_attachments }}
-  <div class="flex flex-wrap space-x-3">
-    {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+  {{ if or $doi $arxiv $item.Params.links $has_attachments }}
+  <div class="mt-2 flex flex-wrap items-center gap-2">
+    {{ with $doi }}
+    <a href="https://doi.org/{{ . }}" target="_blank" rel="noopener"
+       class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">{{ $doi_label }}</a>
+    {{ end }}
+    {{ if and $arxiv (not $doi_is_arxiv) (not $has_arxiv_link) }}
+    <a href="https://arxiv.org/abs/{{ $arxiv }}" target="_blank" rel="noopener"
+       class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">arXiv</a>
+    {{ end }}
+    {{ range $item.Params.links }}
+      {{ $name := .name | default .url }}
+      {{ with .url }}
+      <a href="{{ . }}" target="_blank" rel="noopener"
+         class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">{{ $name }}</a>
+      {{ end }}
+    {{ end }}
   </div>
   {{ end }}
 

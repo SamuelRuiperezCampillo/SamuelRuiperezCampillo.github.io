@@ -1,8 +1,27 @@
 {{ define "main" }}
 
 {{ $all := where .Pages "Section" "publications" }}
-{{ $sorted := sort $all "Date" "desc" }}
-{{ $total := len $sorted }}
+
+{{/* Partition into the three CV-mirroring groups:
+     - preprints: publication_types contains "preprint"  -> "Manuscripts Under Review"
+     - reviews:   non-preprint with cv_section == "review" -> "Reviews, Meta-Analyses, and Perspectives"
+     - original:  everything else non-preprint             -> "Original Research" */}}
+{{ $preprints := slice }}
+{{ $reviews := slice }}
+{{ $original := slice }}
+{{ range $all }}
+  {{ $types := .Params.publication_types | default slice }}
+  {{ if in $types "preprint" }}
+    {{ $preprints = $preprints | append . }}
+  {{ else if eq (.Params.cv_section | default "") "review" }}
+    {{ $reviews = $reviews | append . }}
+  {{ else }}
+    {{ $original = $original | append . }}
+  {{ end }}
+{{ end }}
+{{ $preprints = sort $preprints "Date" "desc" }}
+{{ $reviews = sort $reviews "Date" "desc" }}
+{{ $original = sort $original "Date" "desc" }}
 
 <div class="mx-auto flex max-w-screen-xl">
   <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-12 pt-8">
@@ -12,37 +31,111 @@
         <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100">{{ . }}</h1>
       {{ end }}
 
-      {{/* lg:-ml-14 (3.5rem = w-10 marker + gap-4) hangs the [J#] gutter in
-           the left margin so titles/metadata sit on the same rail as the h1
-           and the other interior pages. Below lg the gutter stays inline. */}}
-      <ol class="mt-8 space-y-6 list-none p-0 lg:-ml-14">
-        {{ range $i, $p := $sorted }}
-          {{ $marker := printf "J%d" (add $i 1) }}
-          {{ $year := "" }}
-          {{ with $p.Date }}{{ $year = .Format "2006" }}{{ end }}
-          <li class="flex gap-4 items-baseline">
-            <span class="text-slate-500 dark:text-slate-400 text-sm font-semibold tabular-nums whitespace-nowrap w-10 shrink-0">[{{ $marker }}]</span>
-            <div class="flex-1 min-w-0">
-              <a href="{{ $p.RelPermalink }}" class="text-slate-900 dark:text-slate-100 hover:text-primary-600 dark:hover:text-primary-400 font-medium leading-snug">{{ $p.Title }}</a>
-              <div class="mt-1 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                {{ partial "page_metadata_authors" $p }}
-              </div>
-              {{ $types := $p.Params.publication_types | default slice }}
-              {{ $meta := slice }}
-              {{ if $p.Params.publication }}{{ $meta = $meta | append (printf "%v" ($p.Params.publication | markdownify)) }}
-              {{ else if in $types "preprint" }}{{ $meta = $meta | append "arXiv preprint; Under review" }}{{ end }}
-              {{ with $year }}{{ $meta = $meta | append . }}{{ end }}
-              {{ if $meta }}
-              <div class="mt-1 text-sm text-slate-500 dark:text-slate-400">{{ delimit $meta "; " | safeHTML }}</div>
-              {{ end }}
-            </div>
-          </li>
-        {{ end }}
-      </ol>
+      {{/* ---- Group a: Manuscripts Under Review (preprints, unnumbered) ---- */}}
+      {{ if $preprints }}
+      <section class="mt-12">
+        <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Manuscripts Under Review</h2>
+        {{ template "pub-list" (dict "pages" $preprints "prefix" "") }}
+      </section>
+      {{ end }}
 
-      <p class="mt-8 text-sm text-slate-500 dark:text-slate-400"><span class="author-equal">*</span>Co-first authors</p>
+      {{/* ---- Group b: Journal Publications; Original Research (J#) ---- */}}
+      {{ if $original }}
+      <section class="mt-14">
+        <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Journal Publications; Original Research</h2>
+        <p class="mt-3 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">My research spans computer science, electrical engineering, biomedical engineering, and clinical and translational medicine. These contributions range from methodological advances in machine learning, generative modeling, and signal processing to the development and clinical validation of computational methods for physiological systems and healthcare. Most are Q1 (often D1) journals.</p>
+        {{ template "pub-list" (dict "pages" $original "prefix" "J") }}
+      </section>
+      {{ end }}
+
+      {{/* ---- Group c: Reviews, Meta-Analyses, and Perspectives (R#) ---- */}}
+      {{ if $reviews }}
+      <section class="mt-14">
+        <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Journal Publications; Reviews, Meta-Analyses, and Perspectives</h2>
+        <p class="mt-3 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Contributions to scientific statements, systematic reviews, and perspectives shaping the methodological foundations, clinical translation, education, and responsible adoption of AI in medicine. All Q1 (often D1) journals.</p>
+        {{ template "pub-list" (dict "pages" $reviews "prefix" "R") }}
+      </section>
+      {{ end }}
+
+      <p class="mt-10 text-sm text-slate-500 dark:text-slate-400"><span class="author-equal">*</span>Co-first authors</p>
 
     </main>
   </article>
 </div>
+{{ end }}
+
+{{/* ---------------------------------------------------------------------------
+     Shared list renderer. `prefix` is "" (unnumbered), "J", or "R"; entries are
+     numbered reverse-chronologically within the group. Each row carries a year
+     gutter-style marker, author line, venue line, and the small link buttons
+     (DOI/Link, arXiv when an arXiv id exists, plus any front-matter `links:`).
+--------------------------------------------------------------------------- */}}
+{{ define "pub-list" }}
+  {{ $pages := .pages }}
+  {{ $prefix := .prefix }}
+  {{ $total := len $pages }}
+  <ol class="mt-6 space-y-6 list-none p-0 lg:-ml-14">
+    {{ range $i, $p := $pages }}
+      {{ $marker := "" }}
+      {{ if $prefix }}{{ $marker = printf "%s%d" $prefix (sub $total $i) }}{{ end }}
+      {{ $year := "" }}
+      {{ with $p.Date }}{{ $year = .Format "2006" }}{{ end }}
+
+      {{/* collect link targets from hugoblox.ids (doi + arxiv) */}}
+      {{ $doi := "" }}
+      {{ $arxiv := "" }}
+      {{ with $p.Params.hugoblox }}{{ with .ids }}
+        {{ with .doi }}{{ $doi = . }}{{ end }}
+        {{ with .arxiv }}{{ $arxiv = printf "%v" . }}{{ end }}
+      {{ end }}{{ end }}
+      {{/* an arXiv DOI already points at arXiv; don't duplicate the button */}}
+      {{ $doi_is_arxiv := and $doi (hasPrefix (lower $doi) "10.48550/arxiv") }}
+      {{ $doi_label := cond $doi_is_arxiv "arXiv" "DOI" }}
+
+      <li class="flex gap-4 items-baseline">
+        <span class="text-slate-500 dark:text-slate-400 text-sm font-semibold tabular-nums whitespace-nowrap w-10 shrink-0">{{ with $marker }}[{{ . }}]{{ end }}</span>
+        <div class="flex-1 min-w-0">
+          <a href="{{ $p.RelPermalink }}" class="text-slate-900 dark:text-slate-100 hover:text-primary-600 dark:hover:text-primary-400 font-medium leading-snug">{{ $p.Title }}</a>
+          <div class="mt-1 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            {{ partial "page_metadata_authors" $p }}
+          </div>
+          {{ $types := $p.Params.publication_types | default slice }}
+          {{ $meta := slice }}
+          {{ if $p.Params.publication }}{{ $meta = $meta | append (printf "%v" ($p.Params.publication | markdownify)) }}
+          {{ else if in $types "preprint" }}{{ $meta = $meta | append "arXiv preprint; Under review" }}{{ end }}
+          {{ with $year }}{{ $meta = $meta | append . }}{{ end }}
+          {{ if $meta }}
+          <div class="mt-1 text-sm text-slate-500 dark:text-slate-400">{{ delimit $meta "; " | safeHTML }}</div>
+          {{ end }}
+
+          {{/* small link buttons */}}
+          {{ $has_arxiv_link := false }}
+          {{ range $p.Params.links }}{{ if eq (lower (.name | default "")) "arxiv" }}{{ $has_arxiv_link = true }}{{ end }}{{ end }}
+          {{ if or $doi $arxiv $p.Params.links }}
+          <div class="mt-2 flex flex-wrap items-center gap-2">
+            {{ with $doi }}
+            <a href="https://doi.org/{{ . }}" target="_blank" rel="noopener"
+               class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">{{ $doi_label }}</a>
+            {{ end }}
+            {{/* arXiv button from the id, unless the DOI already is arXiv or a links: arXiv entry covers it */}}
+            {{ if and $arxiv (not $doi_is_arxiv) (not $has_arxiv_link) }}
+            <a href="https://arxiv.org/abs/{{ $arxiv }}" target="_blank" rel="noopener"
+               class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">arXiv</a>
+            {{ end }}
+            {{ range $p.Params.links }}
+              {{ $name := .name | default .url }}
+              {{/* skip a links: arXiv entry when the DOI already resolves to arXiv (avoids a duplicate button) */}}
+              {{ if not (and $doi_is_arxiv (eq (lower ($name | string)) "arxiv")) }}
+              {{ with .url }}
+              <a href="{{ . }}" target="_blank" rel="noopener"
+                 class="inline-flex items-center px-2.5 py-1 rounded-md border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 text-xs font-medium hover:border-primary-600 hover:text-primary-700 dark:hover:border-primary-400 dark:hover:text-primary-300 transition-colors">{{ $name }}</a>
+              {{ end }}
+              {{ end }}
+            {{ end }}
+          </div>
+          {{ end }}
+        </div>
+      </li>
+    {{ end }}
+  </ol>
 {{ end }}

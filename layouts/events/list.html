@@ -35,10 +35,10 @@
 {{ define "partials/talks-group-list.html" }}
   <ol class="mt-5 space-y-4 list-none p-0">
     {{ range . }}
-      {{ $year := "" }}
-      {{ with .Date }}{{ $year = .Format "2006" }}{{ end }}
-      <li class="flex gap-3 items-baseline">
-        <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">{{ $year }}</span>
+      {{ $date := "" }}
+      {{ with .Date }}{{ $date = .Format "Jan 2006" }}{{ end }}
+      <li class="flex gap-4 items-baseline">
+        <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">{{ $date }}</span>
         <div class="flex-1">
           <a href="{{ .RelPermalink }}" class="text-slate-900 dark:text-slate-100 hover:text-primary-600 dark:hover:text-primary-400 font-medium leading-snug">{{ .Title }}</a>
           {{ $meta := slice }}

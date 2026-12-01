@@ -154,6 +154,9 @@ sections:
       title: ''
       text: |
         <div class="container px-4 sm:px-6 mx-auto max-w-3xl"><h2 class="bbloxh2 hb-section-title text-3xl font-bold tracking-tight">Selected Publications</h2></div>
+        <div class="container px-4 sm:px-6 mx-auto max-w-3xl py-2">
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">My research spans computer science, electrical engineering, biomedical engineering, and clinical and translational medicine, with 12 first-authored original research articles published or under review. These contributions range from methodological advances in machine learning, generative modeling, and signal processing to the development and clinical validation of computational methods for physiological systems and healthcare. Most are Q1 (often D1) journals.</p>
+        </div>
     design:
       columns: '1'
 
@@ -252,10 +255,24 @@ sections:
               </div>
             </li>
             <li class="flex gap-3 items-baseline">
-              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2024</span>
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2023</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Award to the Five Honorary Alumni</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Universidad Carlos III de Madrid</div>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation Award</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Spanish National Society of General Medicine Congress (SEMG)</div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2023</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Young Investigator Award <span class="text-slate-500 text-sm">(co-author)</span></span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">e-Cardiology, ESC Congress 2023</div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2020</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">First Prize "José María Ferrero Corral"</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Spanish Society of Biomedical Engineering (SEIB); outstanding undergraduate research</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline">
@@ -270,6 +287,27 @@ sections:
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Rafael del Pino Excellence Fellowship</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5"><a href="https://www.frdelpino.es/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Rafael del Pino Foundation</a>; full master's funding at ETH Zurich, €48,000</div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2020</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Engineering School Distinction</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">One of the top 8 records (top &lt; 0.1%) at Universidad Carlos III de Madrid</div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2017–19</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Madrid Award for Academic Excellence</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Region of Madrid; awarded in 2017, 2018 and 2019</div>
+              </div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2018</span>
+              <div class="flex-1">
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Scholarship for Excellent Academic Performance</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">International exchange at Georgia Tech</div>
               </div>
             </li>
           </ol>

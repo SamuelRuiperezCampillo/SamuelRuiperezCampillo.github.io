@@ -35,6 +35,7 @@ authors:
 date: "2026-11-14T00:00:00Z"
 publishDate: "2026-11-14T00:00:00Z"
 publication_types: ["article-journal"]
+cv_section: review
 publication: "*European Heart Journal*"
 abstract: ""
 summary: "Authored on behalf of the ESC Digital Cardiology and Artificial Intelligence Learning Pathway Task Force."

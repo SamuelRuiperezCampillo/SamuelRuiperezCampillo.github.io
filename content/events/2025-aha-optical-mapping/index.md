@@ -8,5 +8,5 @@ awards:
 authors:
   - me
 talk_type: conference
-featured: false
+featured: true
 ---

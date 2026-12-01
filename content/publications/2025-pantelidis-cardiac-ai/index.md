@@ -16,6 +16,7 @@ authors:
 date: "2025-04-01T00:00:00Z"
 publishDate: "2025-04-01T00:00:00Z"
 publication_types: ["article-journal"]
+cv_section: review
 publication: "*Biomedicines*"
 impact_factor: 3.9
 abstract: |-
@@ -24,4 +25,7 @@ tags:
 - "Review"
 - "AI in Cardiology"
 featured: false
+hugoblox:
+  ids:
+    doi: "10.3390/biomedicines13051019"
 ---

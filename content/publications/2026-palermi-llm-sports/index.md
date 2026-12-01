@@ -19,6 +19,7 @@ authors:
 date: "2026-07-27T00:00:00Z"
 publishDate: "2026-07-27T00:00:00Z"
 publication_types: ["article-journal"]
+cv_section: review
 publication: "*Progress in Cardiovascular Diseases*"
 abstract: |-
   **Background:** Large language models (LLMs) are increasingly integrated into clinical artificial intelligence (AI) workflows, with emerging applications in medical documentation, information synthesis, guideline retrieval, and patient communication. Recent advances in foundation models, including multimodal systems, have further expanded these capabilities. However, current evidence derives predominantly from examination-style benchmarks, retrospective vignettes, and hospital-based populations, limiting its direct applicability to athlete-centered cardiovascular care. Sports cardiology represents a uniquely challenging environment for AI because of low disease prevalence, physiological-pathological overlap, longitudinal uncertainty, and eligibility-driven decision-making.

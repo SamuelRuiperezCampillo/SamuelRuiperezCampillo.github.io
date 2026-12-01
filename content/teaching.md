@@ -20,7 +20,14 @@ sections:
       title: 'Invited Lecturer'
       text: |
         <ol class="hb-dense list-none p-0 m-0">
-          <li class="flex gap-4 items-baseline py-1.5">
+          <li class="flex gap-4 items-baseline py-1.5 border-b border-slate-200/60 dark:border-slate-700/40 last:border-b-0">
+            <span class="w-28 shrink-0 text-sm tabular-nums whitespace-nowrap text-slate-500 dark:text-slate-400">Oct 2026</span>
+            <div class="flex-1 min-w-0">
+              <p class="text-[0.95rem] font-medium text-slate-900 dark:text-slate-100 leading-snug m-0">Generative Modelling, Representation Learning, and Multimodal Fusion in Medicine</p>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5 leading-snug m-0">PhD programme in Computer Science, University of Oxford and Imperial College London; Oxford, UK.</p>
+            </div>
+          </li>
+          <li class="flex gap-4 items-baseline py-1.5 border-b border-slate-200/60 dark:border-slate-700/40 last:border-b-0">
             <span class="w-28 shrink-0 text-sm tabular-nums whitespace-nowrap text-slate-500 dark:text-slate-400">2026</span>
             <div class="flex-1 min-w-0">
               <p class="text-[0.95rem] font-medium text-slate-900 dark:text-slate-100 leading-snug m-0">Engineering, Coding, and AI Essentials for Electrophysiologists</p>
@@ -33,6 +40,7 @@ sections:
     content:
       title: 'Teaching Assistant: ETH Zurich, Department of Computer Science'
       text: |
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-snug mt-0 mb-3">Contributed to curriculum development, design of teaching materials, and delivery of theoretical and practical lectures. Responsibilities included developing and grading examinations, designing programming assignments, leading tutorials, holding office hours, and mentoring students in machine learning.</p>
         <ol class="hb-dense list-none p-0 m-0">
           <li class="flex gap-4 items-baseline py-1.5 border-b border-slate-200/60 dark:border-slate-700/40 last:border-b-0">
             <span class="w-28 shrink-0 text-sm tabular-nums whitespace-nowrap text-slate-500 dark:text-slate-400">Fall 2026</span>
@@ -76,6 +84,7 @@ sections:
     content:
       title: 'Student Supervision'
       text: |
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-snug mt-0 mb-3">Supervised 15 graduate students across computer science, mathematics, statistics, and biomedical engineering, serving as their primary research supervisor. I conceived the research projects and guided students from problem formulation to scientific dissemination through at least weekly individual meetings, with most completed projects resulting in publications.</p>
         <ol class="hb-dense list-none p-0 m-0">
           <li class="flex gap-4 items-baseline py-2 border-b border-slate-200/60 dark:border-slate-700/40 last:border-b-0">
             <span class="w-28 shrink-0 text-sm tabular-nums whitespace-nowrap text-slate-500 dark:text-slate-400">Fall 2026</span>

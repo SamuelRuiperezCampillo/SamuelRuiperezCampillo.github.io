@@ -10,6 +10,7 @@ authors:
 date: "2025-03-01T00:00:00Z"
 publishDate: "2025-03-01T00:00:00Z"
 publication_types: ["article-journal"]
+cv_section: review
 publication: "*Heart Rhythm*"
 impact_factor: 5.7
 abstract: |-

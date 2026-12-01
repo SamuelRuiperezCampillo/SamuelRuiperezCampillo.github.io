@@ -15,6 +15,7 @@ author_notes:
 date: "2025-08-01T00:00:00Z"
 publishDate: "2025-08-01T00:00:00Z"
 publication_types: ["article-journal"]
+cv_section: review
 publication: "*Frontiers in Immunology*"
 impact_factor: 5.9
 abstract: |-
