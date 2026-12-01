@@ -14,7 +14,7 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
       headings:
-        about: 'About: 🚧 Website in Progress'
+        about: 'About'
         education: ''
         interests: ''
     design:

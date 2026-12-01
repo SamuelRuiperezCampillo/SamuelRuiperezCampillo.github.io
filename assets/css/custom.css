@@ -221,10 +221,18 @@ h3.text-xl, h3.text-2xl {
 }
 
 /* Bio prose: drop the lg bump so hero text matches list typography.
-   Inter wants slightly tighter leading than the serif did. */
+   Inter wants slightly tighter leading than the serif did. The prose
+   class caps lines at 65ch, which left the About text visibly short of
+   the rail's right edge; let it run the full hero rail instead. */
 .resume-biography .prose.prose-lg {
   font-size: 1rem;
   line-height: 1.65;
+  max-width: none;
+}
+/* The module caps .bio-text at 680px, which left the About paragraph
+   visibly short of the rail's right edge; run it the full hero rail. */
+.resume-biography .bio-text {
+  max-width: none;
 }
 
 /* ---- Homepage/section rhythm ---------------------------------------- */
