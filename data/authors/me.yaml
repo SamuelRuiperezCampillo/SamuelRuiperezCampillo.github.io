@@ -8,7 +8,7 @@ name:
 postnominals:
   - MSc
   - MEng
-role: '<span class="hb-role-stack"><a href="https://mds.inf.ethz.ch/team/detail/samuel-ruiperez-campillo" target="_blank" rel="noopener" class="hb-role-line">PhD Candidate <span class="hb-role-aff">at ETH Zurich</span></a><span class="hb-role-line">Research Scientist Consultant <span class="hb-role-aff">at Stanford Medicine</span></span></span>'
+role: '<span class="hb-role-stack"><a href="https://mds.inf.ethz.ch/team/detail/samuel-ruiperez-campillo" target="_blank" rel="noopener" class="hb-role-line">PhD Candidate <span class="hb-role-aff">at ETH Zurich</span></a></span>'
 bio: |
   Samuel Ruipérez-Campillo is a biomedical engineer by training and a PhD
   candidate in Computer Science at ETH Zurich's Institute of Machine Learning
