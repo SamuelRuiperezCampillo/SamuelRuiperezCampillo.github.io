@@ -32,7 +32,7 @@ abstract: |-
 tags:
 - "Cardiac Electrophysiology"
 - "Ventricular Arrhythmia"
-featured: true
+featured: false
 hugoblox:
   ids:
     doi: "10.1016/j.hrthm.2025.09.012"

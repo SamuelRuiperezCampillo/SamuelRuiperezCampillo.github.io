@@ -26,17 +26,21 @@
         {{ partial "page_metadata_authors" . }}
       </div>
 
-      {{/* Venue line: Journal · Year · Type */}}
+      {{/* Venue line: Journal · Year · Type (no leading separator when the
+           venue is empty, e.g. under-review preprints) */}}
+      {{ $printed := false }}
       <div class="mt-2 text-sm text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-1">
         {{ with .Params.publication }}
           <span>{{ . | markdownify }}</span>
+          {{ $printed = true }}
         {{ end }}
         {{ with $year }}
-          <span aria-hidden="true">·</span>
+          {{ if $printed }}<span aria-hidden="true">·</span>{{ end }}
           <span>{{ . }}</span>
+          {{ $printed = true }}
         {{ end }}
         {{ with $pub_type_display }}
-          <span aria-hidden="true">·</span>
+          {{ if $printed }}<span aria-hidden="true">·</span>{{ end }}
           <span>{{ . }}</span>
         {{ end }}
       </div>

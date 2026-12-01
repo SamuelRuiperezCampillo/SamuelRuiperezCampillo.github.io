@@ -7,6 +7,8 @@
 {{ $year_value := $item.Params.event_start | default $item.Date }}
 {{ $year := (time $year_value).Format "2006" }}
 {{ $has_attachments := partial "functions/has_attachments" $item }}
+{{ $types := $item.Params.publication_types | default slice }}
+{{ $is_preprint := and (in $types "preprint") (not $item.Params.publication) }}
 
 <div class="pub-list-item view-citation text-[0.95rem] leading-relaxed text-slate-600 dark:text-slate-400">
 
@@ -22,6 +24,8 @@
     <span class="italic">{{- $item.Params.publication_short | markdownify -}}</span>.
   {{ else if $item.Params.publication }}
     <span class="italic">{{- $item.Params.publication | markdownify -}}</span>.
+  {{ else if $is_preprint }}
+    <span>arXiv preprint · Under review</span>.
   {{ end }}
 
   {{ if $has_attachments }}
@@ -41,6 +45,8 @@
     <span class="italic">{{- $item.Params.publication_short | markdownify -}}</span>,
   {{ else if $item.Params.publication }}
     <span class="italic">{{- $item.Params.publication | markdownify -}}</span>,
+  {{ else if $is_preprint }}
+    <span>arXiv preprint · Under review</span>,
   {{ end }}
   <span class="tabular-nums">{{- $year -}}</span>.
 

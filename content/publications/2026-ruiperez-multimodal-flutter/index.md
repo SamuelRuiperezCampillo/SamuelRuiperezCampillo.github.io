@@ -29,7 +29,7 @@ tags:
 - "Explainable AI"
 - "ECG"
 - "Signal Processing"
-featured: false
+featured: true
 hugoblox:
   ids:
     doi: "10.1109/JTEHM.2026.3694616"

@@ -28,7 +28,7 @@ abstract: |-
 tags:
 - "Cardiac Electrophysiology"
 - "Ventricular Tachycardia"
-featured: false
+featured: true
 hugoblox:
   ids:
     doi: "10.1016/j.hrthm.2024.10.066"

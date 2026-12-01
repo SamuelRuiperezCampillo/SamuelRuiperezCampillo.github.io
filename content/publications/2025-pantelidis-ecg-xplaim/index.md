@@ -30,7 +30,7 @@ tags:
 - "Explainable AI"
 - "ECG"
 - "Arrhythmia"
-featured: false
+featured: true
 hugoblox:
   ids:
     doi: "10.3389/fcvm.2025.1659971"

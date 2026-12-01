@@ -28,13 +28,17 @@
                 {{ partial "page_metadata_authors" $p }}
               </div>
               <div class="mt-1 text-sm text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-1">
-                {{ with $p.Params.publication }}<span>{{ . | markdownify }}</span>{{ end }}
+                {{ $types := $p.Params.publication_types | default slice }}
+                {{ if $p.Params.publication }}<span>{{ $p.Params.publication | markdownify }}</span>
+                {{ else if in $types "preprint" }}<span>arXiv preprint · Under review</span>{{ end }}
                 {{ with $year }}<span aria-hidden="true">·</span><span>{{ . }}</span>{{ end }}
               </div>
             </div>
           </li>
         {{ end }}
       </ol>
+
+      <p class="mt-8 text-sm text-slate-500 dark:text-slate-400"><span class="author-equal">*</span>Equal contribution</p>
 
     </main>
   </article>
