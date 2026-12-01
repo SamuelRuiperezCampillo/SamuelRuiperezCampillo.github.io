@@ -1,4 +1,4 @@
-{{/* Resume Experience — local override of the Hugo Blox block.
+{{/* Resume Experience - local override of the Hugo Blox block.
      Renders education and work experience as the same tabular year-gutter
      hairline list used for Education on the home page: muted tabular year
      column, semibold role/degree, muted institution, hairline separators.
@@ -65,11 +65,13 @@
       {{ if not $secondary }}{{ with index . "company_name" }}{{ $secondary = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
       {{ $summary := "" }}
       {{ with index . "summary" }}{{ $summary = strings.TrimSpace (printf "%v" .) }}{{ end }}
+      {{/* Positions show full month+year ranges ("Feb 2024 – Present"),
+           matching the CV; education keeps year-only ranges. */}}
       {{ $sy := "" }}{{ $ey := "" }}
-      {{ with index . "start" }}{{ $p := try (time .) }}{{ if not $p.Err }}{{ $sy = $p.Value.Format "2006" }}{{ end }}{{ end }}
-      {{ with index . "end" }}{{ $p := try (time .) }}{{ if not $p.Err }}{{ $ey = $p.Value.Format "2006" }}{{ end }}{{ end }}
+      {{ with index . "start" }}{{ $p := try (time .) }}{{ if not $p.Err }}{{ $sy = $p.Value.Format "Jan 2006" }}{{ end }}{{ end }}
+      {{ with index . "end" }}{{ $p := try (time .) }}{{ if not $p.Err }}{{ $ey = $p.Value.Format "Jan 2006" }}{{ end }}{{ end }}
       {{ $range := "" }}
-      {{ if and $sy $ey }}{{ $range = cond (eq $sy $ey) $sy (printf "%s–%s" $sy $ey) }}{{ else if $sy }}{{ $range = printf "%s–" $sy }}{{ end }}
+      {{ if and $sy $ey }}{{ $range = cond (eq $sy $ey) $sy (printf "%s – %s" $sy $ey) }}{{ else if $sy }}{{ $range = printf "%s – Present" $sy }}{{ end }}
       {{ if or $primary $secondary }}
         {{ $experience = $experience | append (dict "primary" $primary "secondary" $secondary "secondary_url" "" "range" $range "summary" $summary) }}
       {{ end }}
@@ -83,8 +85,10 @@
 {{ with index $content "education_title" }}{{ $edu_title = strings.TrimSpace (printf "%v" .) }}{{ end }}
 {{ $exp_title := i18n "experience" | default "Experience" }}
 {{ with index $content "experience_title" }}{{ $exp_title = strings.TrimSpace (printf "%v" .) }}{{ end }}
-{{ $edu_section := dict "title" $edu_title "items" $education }}
-{{ $exp_section := dict "title" $exp_title "items" $experience }}
+{{/* Positions carry "Mon YYYY – Mon YYYY" ranges, which need a wider
+     gutter than education's year-only ranges. */}}
+{{ $edu_section := dict "title" $edu_title "items" $education "gutter" "w-24" }}
+{{ $exp_section := dict "title" $exp_title "items" $experience "gutter" "w-36" }}
 {{ $ordered := cond $is_education_first (slice $edu_section $exp_section) (slice $exp_section $edu_section) }}
 
 <div class="mx-auto w-full max-w-3xl px-6 md:px-12">
@@ -93,10 +97,11 @@
       {{ if gt (len .items) 0 }}
       <section class="w-full">
         <h2 class="bbloxh2 hb-section-title text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100">{{ .title }}</h2>
+        {{ $gutter := .gutter | default "w-24" }}
         <ol class="list-none p-0 m-0 mt-2">
           {{ range .items }}
           <li class="flex gap-4 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
-            <span class="w-24 shrink-0 text-sm tabular-nums whitespace-nowrap text-slate-500 dark:text-slate-400">{{ .range }}</span>
+            <span class="{{ $gutter }} shrink-0 text-sm tabular-nums whitespace-nowrap text-slate-500 dark:text-slate-400">{{ .range }}</span>
             <div class="flex-1 min-w-0">
               {{ with .primary }}
               <p class="text-base font-semibold text-slate-900 dark:text-slate-100 leading-snug m-0">{{ . }}</p>

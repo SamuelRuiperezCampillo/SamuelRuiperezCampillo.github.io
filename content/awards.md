@@ -35,8 +35,8 @@ sections:
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Editor-in-Chief's Featured Article of the Month</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-                  <a href="https://doi.org/10.1161/CIRCEP.125.014061" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Circulation: Arrhythmia and Electrophysiology</a>
-                  — for "The Impact of Catheter Configuration on the Mapping of Atrial Fibrillation"
+                  <a href="https://doi.org/10.1161/CIRCEP.125.014061" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Circulation: Arrhythmia and Electrophysiology</a>;
+                  for "The Impact of Catheter Configuration on the Mapping of Atrial Fibrillation"
                 </div>
               </div>
             </li>
@@ -44,7 +44,7 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2026</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Top 8% of All Submitted Papers</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Medical Imaging with Deep Learning (MIDL) — Oral</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Medical Imaging with Deep Learning (MIDL), Oral</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
@@ -57,14 +57,14 @@ sections:
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2025</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation in Multimodal AI &amp; Foundational Models</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">European Society of Cardiology — Digital Health &amp; AI Summit</div>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation on Multimodal AI, Foundation Models</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">European Society of Cardiology; Digital Health &amp; AI Summit</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2025</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation — Physionet Challenge 2025</span>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation; Physionet Challenge 2025</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
                   <a href="https://physionetchallenges.org/2025/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">IEEE Computing in Cardiology</a>
                 </div>
@@ -75,8 +75,8 @@ sections:
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Editor-in-Chief's Featured Article of the Month</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-                  <a href="https://doi.org/10.1161/CIRCEP.124.012860" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Circulation: Arrhythmia and Electrophysiology</a>
-                  — for "Comparing Phenotypes for Acute and Long-Term Response to AF Ablation Using Machine Learning"
+                  <a href="https://doi.org/10.1161/CIRCEP.124.012860" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Circulation: Arrhythmia and Electrophysiology</a>;
+                  for "Comparing Phenotypes for Acute and Long-Term Response to AF Ablation Using Machine Learning"
                 </div>
               </div>
             </li>
@@ -97,7 +97,7 @@ sections:
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2024</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Honorary Alumnus (one of five)</span>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Award to the Five Honorary Alumni</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Universidad Carlos III de Madrid</div>
               </div>
             </li>
@@ -105,7 +105,7 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2023</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation Award</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Spanish Society of General Medicine Congress (SEMG)</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Spanish National Society of General Medicine Congress (SEMG)</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
@@ -119,13 +119,13 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2022</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">HRS Travel Award</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Heart Rhythm Society — attendance grant for HRS, San Francisco</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Heart Rhythm Society; attendance grant for HRS, San Francisco</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2022</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">First Prize "Ferrán Mocholí" — Best Scientific Journal Article</span>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">First Prize "Ferrán Mocholí"; Best Scientific Journal Article</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">ITACA Institute, Polytechnic University of Valencia</div>
               </div>
             </li>
@@ -134,8 +134,8 @@ sections:
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Fung Excellence Scholarship</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-                  <a href="https://funginstitute.berkeley.edu/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">UC Berkeley Fung Institute</a>
-                  — scholarship for the MEng programme
+                  <a href="https://funginstitute.berkeley.edu/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">UC Berkeley Fung Institute</a>;
+                  scholarship for the MEng programme
                 </div>
               </div>
             </li>
@@ -143,7 +143,7 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2020</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">First Prize "José María Ferrero Corral"</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Spanish Society of Biomedical Engineering (SEIB) — outstanding undergraduate research</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Spanish Society of Biomedical Engineering (SEIB); outstanding undergraduate research</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
@@ -158,8 +158,8 @@ sections:
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">"la Caixa" Excellence Fellowship</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-                  <a href="https://fundacionlacaixa.org/en/scholarships-postgraduate-studies-north-america" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">"la Caixa" Foundation</a>
-                  — full master's funding at UC Berkeley<span class="ml-1 text-slate-500 dark:text-slate-400">· $100,000</span>
+                  <a href="https://fundacionlacaixa.org/en/scholarships-postgraduate-studies-north-america" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">"la Caixa" Foundation</a>;
+                  full master's funding at UC Berkeley, $100,000
                 </div>
               </div>
             </li>
@@ -168,8 +168,8 @@ sections:
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Rafael del Pino Excellence Fellowship</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-                  <a href="https://www.frdelpino.es/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Rafael del Pino Foundation</a>
-                  — full master's funding at ETH Zurich<span class="ml-1 text-slate-500 dark:text-slate-400">· €48,000</span>
+                  <a href="https://www.frdelpino.es/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Rafael del Pino Foundation</a>;
+                  full master's funding at ETH Zurich, €48,000
                 </div>
               </div>
             </li>
@@ -184,7 +184,7 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2019</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Poster Award</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Spanish Society of General Medicine Congress (SEMG)</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Spanish National Society of General Medicine Congress (SEMG)</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
@@ -198,14 +198,14 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2017–2019</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Madrid Award for Academic Excellence</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Region of Madrid — awarded in 2017, 2018 and 2019</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Region of Madrid; awarded in 2017, 2018 and 2019</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2018</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Scholarship for Excellent Academic Performance</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">International exchange at Georgia Tech — one academic year</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">International exchange at Georgia Tech; one academic year</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline py-3 border-b border-slate-200/80 dark:border-slate-700/60 last:border-b-0">
@@ -219,7 +219,7 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-20 shrink-0">2016</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Castilla-La Mancha Honours</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Region of Castilla-La Mancha — excellence of records</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Region of Castilla-La Mancha; excellence of records</div>
               </div>
             </li>
           </ol>

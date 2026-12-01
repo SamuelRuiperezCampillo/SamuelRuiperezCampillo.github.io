@@ -19,7 +19,7 @@ hugoblox:
     # Schema.org type for structured data
     type: person # person | organization | local_business
     # Short tagline displayed on your site
-    tagline: "Machine learning for cardiology · PhD candidate, ETH Zurich"
+    tagline: "Machine learning for cardiology; PhD candidate, ETH Zurich"
     # Site meta description for search engines and social sharing
     description: "Samuel Ruipérez-Campillo is a PhD candidate in Computer Science
       at ETH Zurich working on machine learning for cardiology, with visiting

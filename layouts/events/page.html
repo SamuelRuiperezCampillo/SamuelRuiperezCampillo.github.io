@@ -22,22 +22,13 @@
         </div>
       {{ end }}
 
-      {{/* Venue line: Event · Location · Year · Kind */}}
-      <div class="mt-2 text-sm text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-1">
-        {{ with .Params.event_name }}
-          <span class="italic">{{ . }}</span>
-        {{ end }}
-        {{ with .Params.location }}
-          <span aria-hidden="true">·</span>
-          <span>{{ . }}</span>
-        {{ end }}
-        {{ with $year }}
-          <span aria-hidden="true">·</span>
-          <span>{{ . }}</span>
-        {{ end }}
-        <span aria-hidden="true">·</span>
-        <span>{{ $kind }}</span>
-      </div>
+      {{/* Venue line: Event; Location; Year; Kind */}}
+      {{ $meta := slice }}
+      {{ with .Params.event_name }}{{ $meta = $meta | append (printf `<span class="italic">%s</span>` (htmlEscape .)) }}{{ end }}
+      {{ with .Params.location }}{{ $meta = $meta | append (htmlEscape .) }}{{ end }}
+      {{ with $year }}{{ $meta = $meta | append . }}{{ end }}
+      {{ $meta = $meta | append $kind }}
+      <div class="mt-2 text-sm text-slate-500 dark:text-slate-400">{{ delimit $meta "; " | safeHTML }}</div>
 
       {{/* Awards */}}
       {{ with .Params.awards }}

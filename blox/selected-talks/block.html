@@ -1,4 +1,4 @@
-{{/* Selected Talks — featured events in one reverse-chronological list. */}}
+{{/* Selected Talks - featured events in one reverse-chronological list. */}}
 
 {{ $block := .wcBlock }}
 {{ $content := $block.content }}
@@ -23,11 +23,11 @@
           <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">{{ $year }}</span>
           <div class="flex-1">
             <a href="{{ .RelPermalink }}" class="text-slate-900 dark:text-slate-100 hover:text-primary-600 dark:hover:text-primary-400 font-medium leading-snug">{{ .Title }}</a>
-            <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-              {{ with .Params.event_name }}<span>{{ . }}</span>{{ end }}
-              {{ with .Params.location }}<span aria-hidden="true"> · </span><span>{{ . }}</span>{{ end }}
-              {{ if eq .Params.talk_type "invited" }}<span aria-hidden="true"> · </span><span>Invited talk</span>{{ end }}
-            </div>
+            {{ $meta := slice }}
+            {{ with .Params.event_name }}{{ $meta = $meta | append . }}{{ end }}
+            {{ with .Params.location }}{{ $meta = $meta | append . }}{{ end }}
+            {{ if eq .Params.talk_type "invited" }}{{ $meta = $meta | append "Invited talk" }}{{ end }}
+            {{ if $meta }}<div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">{{ delimit $meta "; " }}</div>{{ end }}
           </div>
         </li>
       {{ end }}

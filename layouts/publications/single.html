@@ -21,31 +21,22 @@
         {{- .Title -}}
       </h1>
 
-      {{/* Authors — bold for me, asterisks for co-first */}}
+      {{/* Authors - bold for me, asterisks for co-first */}}
       <div class="mt-3 text-base text-slate-700 dark:text-slate-300 leading-relaxed">
         {{ partial "page_metadata_authors" . }}
       </div>
 
-      {{/* Venue line: Journal · Year · Type (no leading separator when the
-           venue is empty, e.g. under-review preprints) */}}
-      {{ $printed := false }}
-      <div class="mt-2 text-sm text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-1">
-        {{ with .Params.publication }}
-          <span>{{ . | markdownify }}</span>
-          {{ $printed = true }}
-        {{ end }}
-        {{ with $year }}
-          {{ if $printed }}<span aria-hidden="true">·</span>{{ end }}
-          <span>{{ . }}</span>
-          {{ $printed = true }}
-        {{ end }}
-        {{ with $pub_type_display }}
-          {{ if $printed }}<span aria-hidden="true">·</span>{{ end }}
-          <span>{{ . }}</span>
-        {{ end }}
-      </div>
+      {{/* Venue line: Journal; Year; Type (nothing leads when the venue is
+           empty, e.g. under-review preprints) */}}
+      {{ $meta := slice }}
+      {{ with .Params.publication }}{{ $meta = $meta | append (printf "%v" (. | markdownify)) }}{{ end }}
+      {{ with $year }}{{ $meta = $meta | append . }}{{ end }}
+      {{ with $pub_type_display }}{{ $meta = $meta | append (printf "%v" .) }}{{ end }}
+      {{ if $meta }}
+      <div class="mt-2 text-sm text-slate-500 dark:text-slate-400">{{ delimit $meta "; " | safeHTML }}</div>
+      {{ end }}
 
-      {{/* Link buttons — primary "Link" points at the DOI (or arXiv)
+      {{/* Link buttons - primary "Link" points at the DOI (or arXiv)
            target; any front-matter `links:` entries render alongside. */}}
       {{ $url := "" }}
       {{ with .Params.hugoblox }}

@@ -5,7 +5,7 @@ event_name: "IEEE Computing in Cardiology"
 location: "São Paulo, Brazil"
 summary: "SwissBeatsNet, a multilead masked autoencoder for Chagas disease detection, presented at the Physionet Challenge 2025."
 awards:
-  - "Best Oral Presentation Award — Physionet Challenge 2025"
+  - "Best Oral Presentation; Physionet Challenge 2025"
 authors:
   - me
 talk_type: conference

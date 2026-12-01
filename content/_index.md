@@ -14,7 +14,7 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
       headings:
-        about: 'About — 🚧 Website in Progress'
+        about: 'About: 🚧 Website in Progress'
         education: ''
         interests: ''
     design:
@@ -199,7 +199,7 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2026</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation in AI for Electrophysiology</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">European Society of Cardiology — Digital Health &amp; AI Summit, Basel</div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">European Society of Cardiology; Digital Health &amp; AI Summit, Basel</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline">
@@ -226,14 +226,14 @@ sections:
             <li class="flex gap-3 items-baseline">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2025</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation in Multimodal AI &amp; Foundational Models</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">European Society of Cardiology — Digital Health &amp; AI Summit</div>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation on Multimodal AI, Foundation Models</span>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">European Society of Cardiology; Digital Health &amp; AI Summit</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2025</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation — Physionet Challenge 2025</span>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Best Oral Presentation; Physionet Challenge 2025</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5"><a href="https://physionetchallenges.org/2025/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">IEEE Computing in Cardiology</a></div>
               </div>
             </li>
@@ -254,7 +254,7 @@ sections:
             <li class="flex gap-3 items-baseline">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2024</span>
               <div class="flex-1">
-                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Honorary Alumnus (one of five)</span>
+                <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Award to the Five Honorary Alumni</span>
                 <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Universidad Carlos III de Madrid</div>
               </div>
             </li>
@@ -262,14 +262,14 @@ sections:
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2020</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">"la Caixa" Excellence Fellowship</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5"><a href="https://fundacionlacaixa.org/en/scholarships-postgraduate-studies-north-america" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">"la Caixa" Foundation</a> — full master's funding at UC Berkeley<span class="ml-1 text-slate-500 dark:text-slate-400">· $100,000</span></div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5"><a href="https://fundacionlacaixa.org/en/scholarships-postgraduate-studies-north-america" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">"la Caixa" Foundation</a>; full master's funding at UC Berkeley, $100,000</div>
               </div>
             </li>
             <li class="flex gap-3 items-baseline">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums whitespace-nowrap w-12 shrink-0">2020</span>
               <div class="flex-1">
                 <span class="text-slate-900 dark:text-slate-100 font-medium leading-snug">Rafael del Pino Excellence Fellowship</span>
-                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5"><a href="https://www.frdelpino.es/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Rafael del Pino Foundation</a> — full master's funding at ETH Zurich<span class="ml-1 text-slate-500 dark:text-slate-400">· €48,000</span></div>
+                <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5"><a href="https://www.frdelpino.es/" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400">Rafael del Pino Foundation</a>; full master's funding at ETH Zurich, €48,000</div>
               </div>
             </li>
           </ol>

@@ -1,4 +1,4 @@
-{{/* Citation view — local restyle of the Hugo Blox `citation` view.
+{{/* Citation view - local restyle of the Hugo Blox `citation` view.
      Same content and APA ordering as upstream; drops the Font Awesome
      file icon and the heavy underline, and aligns the typography with
      the talks/awards lists (slate text, one blue accent on hover). */}}
@@ -25,7 +25,7 @@
   {{ else if $item.Params.publication }}
     <span class="italic">{{- $item.Params.publication | markdownify -}}</span>.
   {{ else if $is_preprint }}
-    <span>arXiv preprint · Under review</span>.
+    <span>arXiv preprint; Under review</span>.
   {{ end }}
 
   {{ if $has_attachments }}
@@ -46,7 +46,7 @@
   {{ else if $item.Params.publication }}
     <span class="italic">{{- $item.Params.publication | markdownify -}}</span>,
   {{ else if $is_preprint }}
-    <span>arXiv preprint · Under review</span>,
+    <span>arXiv preprint; Under review</span>,
   {{ end }}
   <span class="tabular-nums">{{- $year -}}</span>.
 

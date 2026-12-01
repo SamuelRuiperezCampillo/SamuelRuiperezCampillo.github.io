@@ -1,4 +1,4 @@
-{{/* Compact list item — year · title · venue · location. Used by the
+{{/* Compact list item - year / title / venue / location. Used by the
      Highlighted Talks block on the home page. */}}
 
 {{ $item := .item }}
@@ -9,10 +9,10 @@
   <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-12 shrink-0">{{ $year }}</span>
   <div class="flex-1">
     <a href="{{ $item.RelPermalink }}" class="text-slate-900 dark:text-slate-100 hover:text-primary-600 dark:hover:text-primary-400 font-medium leading-snug">{{ $item.Title }}</a>
-    <div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-      {{ with $item.Params.event_name }}<span>{{ . }}</span>{{ end }}
-      {{ with $item.Params.location }}<span aria-hidden="true"> · </span><span>{{ . }}</span>{{ end }}
-    </div>
+    {{ $meta := slice }}
+    {{ with $item.Params.event_name }}{{ $meta = $meta | append . }}{{ end }}
+    {{ with $item.Params.location }}{{ $meta = $meta | append . }}{{ end }}
+    {{ if $meta }}<div class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">{{ delimit $meta "; " }}</div>{{ end }}
     {{ with $item.Params.awards }}
       <div class="mt-1 flex flex-wrap gap-1.5">
         {{ range . }}

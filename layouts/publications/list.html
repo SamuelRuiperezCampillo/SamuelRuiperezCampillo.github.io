@@ -27,12 +27,14 @@
               <div class="mt-1 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
                 {{ partial "page_metadata_authors" $p }}
               </div>
-              <div class="mt-1 text-sm text-slate-500 dark:text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-1">
-                {{ $types := $p.Params.publication_types | default slice }}
-                {{ if $p.Params.publication }}<span>{{ $p.Params.publication | markdownify }}</span>
-                {{ else if in $types "preprint" }}<span>arXiv preprint · Under review</span>{{ end }}
-                {{ with $year }}<span aria-hidden="true">·</span><span>{{ . }}</span>{{ end }}
-              </div>
+              {{ $types := $p.Params.publication_types | default slice }}
+              {{ $meta := slice }}
+              {{ if $p.Params.publication }}{{ $meta = $meta | append (printf "%v" ($p.Params.publication | markdownify)) }}
+              {{ else if in $types "preprint" }}{{ $meta = $meta | append "arXiv preprint; Under review" }}{{ end }}
+              {{ with $year }}{{ $meta = $meta | append . }}{{ end }}
+              {{ if $meta }}
+              <div class="mt-1 text-sm text-slate-500 dark:text-slate-400">{{ delimit $meta "; " | safeHTML }}</div>
+              {{ end }}
             </div>
           </li>
         {{ end }}

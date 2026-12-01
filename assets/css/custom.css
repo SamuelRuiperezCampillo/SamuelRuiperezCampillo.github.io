@@ -1,5 +1,5 @@
 /* ════════════════════════════════════════════════════════════════════
-   Refined Scholar — quiet academic restyle, Inter edition.
+   Refined Scholar - quiet academic restyle, Inter edition.
    Palette: one blue (primary), slate neutrals. Fonts come from the
    "modern" typography pack (Inter headings + body, variable weights);
    no font-family overrides for content here so all platforms render
@@ -21,7 +21,7 @@
 /* Tailwind's blue-300/400/500 are vivid against #0f172a; pull the
    chroma down ~40% so links and accents read calm, not neon.
    Resolved sRGB + contrast on #0f172a:
-     300 → #9cbee4 (9.3:1) · 400 → #7da8d9 (7.2:1) · 500 → #5890cd (5.3:1) */
+     300 → #9cbee4 (9.3:1) / 400 → #7da8d9 (7.2:1) / 500 → #5890cd (5.3:1) */
 .dark {
   --color-primary-300: oklch(0.79 0.065 251);
   --color-primary-400: oklch(0.72 0.085 252);
@@ -29,7 +29,7 @@
 }
 
 /* ---- Header: flat bar with a hairline rule, set in the body face ---- */
-/* Nav uses Inter via the module's body-font var — same face as content,
+/* Nav uses Inter via the module's body-font var - same face as content,
    kept quiet with regular/medium weights. */
 :root {
   --hb-color-header-bg: #ffffff;
@@ -187,7 +187,7 @@ h3.text-xl, h3.text-2xl {
   font-family: inherit;
 }
 
-/* Role stack — two left-aligned rows, "<role> at <institution>". */
+/* Role stack - two left-aligned rows, "<role> at <institution>". */
 .hb-role-stack {
   display: inline-block;
   text-align: left;
@@ -206,7 +206,7 @@ h3.text-xl, h3.text-2xl {
   color: rgb(226 232 240);
 }
 
-/* Hero social icons: one quiet row, identical in both modes — no ring,
+/* Hero social icons: one quiet row, identical in both modes - no ring,
    no wrap (6 × 2rem + gaps fits the identity column at every width). */
 .hb-social-row {
   flex-wrap: nowrap;
@@ -258,7 +258,7 @@ h3.text-xl, h3.text-2xl {
   padding-top: 1.5rem;
 }
 
-/* Section titles: the one post-hero heading device — a left-aligned
+/* Section titles: the one post-hero heading device - a left-aligned
    1.375rem label sitting on a full-width hairline rule, contained to the
    48rem content rail. Used by every section heading: the hero's About /
    Education / Interests, the homepage markdown/collection headings, the
@@ -278,21 +278,23 @@ h3.text-xl, h3.text-2xl {
   border-bottom-color: rgb(51 65 85 / 0.6);
 }
 
-/* Award badges (talks lists + talk pages): flat outlined chips — hairline
-   border, small radius, muted ink, no fill; one treatment for all award
-   types. */
+/* Award badges (talks lists + talk pages): flat outlined chips - hairline
+   border, small radius, soft fill; one treatment for all award types.
+   Wine/rose family, harmonizing with the Clinical Translation pillar. */
 .hb-badge {
   display: inline-block;
   font-size: 11px;
   line-height: 1.5;
   padding: 0.1rem 0.5rem;
-  border: 1px solid rgb(203 213 225);
+  border: 1px solid rgb(253 164 175);        /* rose-300 */
   border-radius: 0.25rem;
-  color: rgb(71 85 105);
+  color: rgb(159 18 57);                     /* rose-800 */
+  background: rgb(255 241 242);              /* rose-50 */
 }
 .dark .hb-badge {
-  border-color: rgb(71 85 105 / 0.7);
-  color: rgb(148 163 184);
+  border-color: rgb(251 113 133 / 0.4);      /* rose-400/40 */
+  color: rgb(253 164 175);                   /* rose-300 */
+  background: rgb(76 5 25 / 0.3);            /* rose-950/30 */
 }
 
 /* ---- ECG divider (blox/ecg-divider) --------------------------------- */
@@ -381,7 +383,7 @@ h3.text-xl, h3.text-2xl {
 
 /* Prose links (bio, research blurb): quiet blue, no bold. */
 .prose a {
-  color: rgb(29 78 216);        /* blue-700 — 6.7:1 on white */
+  color: rgb(29 78 216);        /* blue-700 - 6.7:1 on white */
   font-weight: inherit;
 }
 .dark .prose a {
@@ -431,6 +433,26 @@ a[href*="/authors/me/"],
 .prose ul.list-none > li {
   padding-left: 0;
   margin-left: 0;
+}
+
+/* Dense table-like lists (teaching page): prose adds li and paragraph
+   margins that bloat each row; zero them so the py-* utilities in the
+   markup set the rhythm, with a hairline 2px offset between the two
+   lines of a supervision entry. */
+.prose ol.hb-dense {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+.prose ol.hb-dense > li {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.prose ol.hb-dense p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.prose ol.hb-dense div > p + p {
+  margin-top: 0.125rem;
 }
 
 /* ---- Mobile header: one row --------------------------------------- */
@@ -490,7 +512,7 @@ a[href*="/authors/me/"],
 /* ════════════════════════════════════════════════════════════════════
    FRAGILE: selectors into Hugo Blox module internals.
    These reach into markup owned by the blox module (pinned in go.mod at
-   v0.0.0-20260502203050); a module bump may silently break them — if a
+   v0.0.0-20260502203050); a module bump may silently break them - if a
    page's section titles or widths regress after an update, look here.
    ════════════════════════════════════════════════════════════════════ */
 
@@ -553,7 +575,7 @@ a[href*="/authors/me/"],
    uppercase category label in the pillar color above a stack of
    compact boxes. Each box carries a hairline border, a 2px left
    accent in the pillar color and a very soft matching tint; hover
-   only shifts the hairline toward the accent — nothing moves.
+   only shifts the hairline toward the accent - nothing moves.
    Pillars stack to one column below 1024px. */
 .hb-pillars {
   display: grid;
