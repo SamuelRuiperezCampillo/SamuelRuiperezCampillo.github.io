@@ -1,0 +1,10 @@
+---
+title: "AI-based wave tracking reduces mapping burden in atrial fibrillation ablation"
+date: "2026-04-01T00:00:00Z"
+event_name: "European Heart Rhythm Association (EHRA)"
+location: "Paris, France"
+authors:
+  - me
+talk_type: conference
+featured: false
+---
