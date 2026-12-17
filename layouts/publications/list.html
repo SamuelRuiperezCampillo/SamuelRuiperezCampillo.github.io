@@ -49,7 +49,7 @@
       <section class="mt-14">
         <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Machine Learning and Computer Vision Conference Papers</h2>
         <p class="mt-3 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Full papers at leading international conferences in machine learning (NeurIPS, ICLR, ICML) and medical imaging and computer vision (MICCAI, MIDL, SPIE).</p>
-        {{ template "pub-list" (dict "pages" $conference "prefix" "C") }}
+        {{ template "pub-list" (dict "pages" $conference "prefix" "" "labels" true) }}
       </section>
       {{ end }}
 
@@ -80,18 +80,22 @@
 
 {{/* ---------------------------------------------------------------------------
      Shared list renderer. `prefix` is "" (unnumbered), "J", or "R"; entries are
-     numbered reverse-chronologically within the group. Each row carries a year
+     numbered reverse-chronologically within the group. With `labels` true the
+     marker is the entry's CV-style venue tag (front matter `cv_label`, e.g.
+     "ICLR 2027") in a wider gutter instead of a number. Each row carries a year
      gutter-style marker, author line, venue line, and the small link buttons
      (DOI/Link, arXiv when an arXiv id exists, plus any front-matter `links:`).
 --------------------------------------------------------------------------- */}}
 {{ define "pub-list" }}
   {{ $pages := .pages }}
   {{ $prefix := .prefix }}
+  {{ $labels := .labels | default false }}
   {{ $total := len $pages }}
-  <ol class="mt-6 space-y-6 list-none p-0 lg:-ml-14">
+  <ol class="mt-6 space-y-6 list-none p-0 {{ if $labels }}lg:-ml-28{{ else }}lg:-ml-14{{ end }}">
     {{ range $i, $p := $pages }}
       {{ $marker := "" }}
-      {{ if $prefix }}{{ $marker = printf "%s%d" $prefix (sub $total $i) }}{{ end }}
+      {{ if $labels }}{{ $marker = $p.Params.cv_label | default "" }}
+      {{ else if $prefix }}{{ $marker = printf "%s%d" $prefix (sub $total $i) }}{{ end }}
       {{ $year := "" }}
       {{ with $p.Date }}{{ $year = .Format "2006" }}{{ end }}
 
@@ -107,7 +111,7 @@
       {{ $doi_label := cond $doi_is_arxiv "arXiv" "DOI" }}
 
       <li class="flex gap-4 items-baseline">
-        <span class="text-slate-500 dark:text-slate-400 text-sm font-semibold tabular-nums whitespace-nowrap w-10 shrink-0">{{ with $marker }}[{{ . }}]{{ end }}</span>
+        <span class="text-slate-500 dark:text-slate-400 text-sm font-semibold tabular-nums whitespace-nowrap {{ if $labels }}w-24{{ else }}w-10{{ end }} shrink-0">{{ with $marker }}[{{ . }}]{{ end }}</span>
         <div class="flex-1 min-w-0">
           <a href="{{ $p.RelPermalink }}" class="text-slate-900 dark:text-slate-100 hover:text-primary-600 dark:hover:text-primary-400 font-medium leading-snug">{{ $p.Title }}</a>
           <div class="mt-1 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">

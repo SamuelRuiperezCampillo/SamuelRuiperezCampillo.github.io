@@ -16,6 +16,7 @@ publishDate: "2026-04-01T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*SPIE Medical Imaging 2026: Image Processing*, vol. 13925, pp. 199–206"
 cv_section: conference
+cv_label: "SPIE 2026"
 tags:
 - "Contrastive Learning"
 - "ECG"
