@@ -44,7 +44,16 @@
       </section>
       {{ end }}
 
-      {{/* ---- Group b: Journal Publications; Original Research (J#) ---- */}}
+      {{/* ---- Group b: Machine Learning and Computer Vision Conference Papers (C#) ---- */}}
+      {{ if $conference }}
+      <section class="mt-14">
+        <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Machine Learning and Computer Vision Conference Papers</h2>
+        <p class="mt-3 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Full papers at leading international conferences in machine learning (NeurIPS, ICLR, ICML) and medical imaging and computer vision (MICCAI, MIDL, SPIE).</p>
+        {{ template "pub-list" (dict "pages" $conference "prefix" "C") }}
+      </section>
+      {{ end }}
+
+      {{/* ---- Group c: Journal Publications; Original Research (J#) ---- */}}
       {{ if $original }}
       <section class="mt-14">
         <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Journal Publications; Original Research</h2>
@@ -53,21 +62,12 @@
       </section>
       {{ end }}
 
-      {{/* ---- Group c: Reviews, Meta-Analyses, and Perspectives (R#) ---- */}}
+      {{/* ---- Group d: Reviews, Meta-Analyses, and Perspectives (R#) ---- */}}
       {{ if $reviews }}
       <section class="mt-14">
         <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Journal Publications; Reviews, Meta-Analyses, and Perspectives</h2>
         <p class="mt-3 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Contributions to scientific statements, systematic reviews, and perspectives shaping the methodological foundations, clinical translation, education, and responsible adoption of AI in medicine. All Q1 (often D1) journals.</p>
         {{ template "pub-list" (dict "pages" $reviews "prefix" "R") }}
-      </section>
-      {{ end }}
-
-      {{/* ---- Group d: Machine Learning and Computer Vision Conference Papers (C#) ---- */}}
-      {{ if $conference }}
-      <section class="mt-14">
-        <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Machine Learning and Computer Vision Conference Papers</h2>
-        <p class="mt-3 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Full papers at leading international conferences in machine learning (NeurIPS, ICLR, ICML) and medical imaging and computer vision (MICCAI, MIDL, SPIE).</p>
-        {{ template "pub-list" (dict "pages" $conference "prefix" "C") }}
       </section>
       {{ end }}
 
