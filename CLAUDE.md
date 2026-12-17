@@ -64,7 +64,9 @@ that section visually after any module/Hugo upgrade.
 - Monetary amounts only on the two major fellowships ("la Caixa" $100,000;
   Rafael del Pino €48,000).
 - Spellings: Physcade Inc., SWiiFT Inc., Universidad Carlos III de Madrid.
-- Git: commit locally; push only when the owner explicitly says so.
+- Git: after a change batch builds green, commit AND push to `main` (deploys the
+  site) — the owner expects edits to go live without a separate "push" instruction
+  (standing instruction, Dec 2026). Never push a broken build.
 - Always verify the build before finishing: `hugo --minify --destination /tmp/<unique>`.
 - Never add `publications.bib` at the repo root (triggers an import workflow PR).
 
@@ -80,4 +82,4 @@ that section visually after any module/Hugo upgrade.
 5. Keep curated lists curated: when adding to Selected Awards or News means
    something else should drop out, or a `featured` flag should be removed,
    ask before demoting anything.
-6. Build green, commit locally, push only on explicit instruction.
+6. Build green, commit, push (auto-deploys).
