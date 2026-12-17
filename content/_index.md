@@ -38,6 +38,10 @@ sections:
           <ol class="space-y-3 list-none p-0">
             <li class="flex gap-3 items-baseline">
               <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Dec 2026</span>
+              <div class="flex-1 leading-snug"><a href="https://arxiv.org/abs/2609.34965" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">Cyclostationary phase conditioning</a> accepted at the main conference track of ICLR 2027, building on our <a href="https://neurips.cc/virtual/2026/loc/paris/176869" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">spotlight presentation</a> at the 2nd Workshop on Principles of Generative Modeling (PriGM) at NeurIPS 2026 in Paris.</div>
+            </li>
+            <li class="flex gap-3 items-baseline">
+              <span class="text-slate-500 dark:text-slate-400 text-sm font-medium tabular-nums w-20 shrink-0">Dec 2026</span>
               <div class="flex-1 leading-snug">Two workshop papers at NeurIPS 2026 in Paris: <a href="/events/2026-neurips-prigm-latent-cycle-phase/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">latent cycle phase for conditional diffusion</a> and <a href="/events/2026-neurips-ts-limits-structure-as-context/" class="hover:text-primary-600 dark:hover:text-primary-400 font-medium">probabilistic diffusion for time-series restoration</a>.</div>
             </li>
             <li class="flex gap-3 items-baseline">

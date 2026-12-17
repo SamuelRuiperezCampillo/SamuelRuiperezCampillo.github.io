@@ -6,5 +6,7 @@ location: "Paris, France"
 authors:
   - me
 talk_type: conference
+awards:
+  - "Spotlight"
 featured: false
 ---

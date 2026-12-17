@@ -2,12 +2,14 @@
 
 {{ $all := where .Pages "Section" "publications" }}
 
-{{/* Partition into the three CV-mirroring groups:
-     - preprints: publication_types contains "preprint"  -> "Manuscripts Under Review"
-     - reviews:   non-preprint with cv_section == "review" -> "Reviews, Meta-Analyses, and Perspectives"
-     - original:  everything else non-preprint             -> "Original Research" */}}
+{{/* Partition into the four CV-mirroring groups:
+     - preprints:  publication_types contains "preprint"  -> "Manuscripts Under Review"
+     - reviews:    non-preprint with cv_section == "review" -> "Reviews, Meta-Analyses, and Perspectives"
+     - conference: non-preprint with cv_section == "conference" -> "Machine Learning and Computer Vision Conference Papers"
+     - original:   everything else non-preprint             -> "Original Research" */}}
 {{ $preprints := slice }}
 {{ $reviews := slice }}
+{{ $conference := slice }}
 {{ $original := slice }}
 {{ range $all }}
   {{ $types := .Params.publication_types | default slice }}
@@ -15,12 +17,15 @@
     {{ $preprints = $preprints | append . }}
   {{ else if eq (.Params.cv_section | default "") "review" }}
     {{ $reviews = $reviews | append . }}
+  {{ else if eq (.Params.cv_section | default "") "conference" }}
+    {{ $conference = $conference | append . }}
   {{ else }}
     {{ $original = $original | append . }}
   {{ end }}
 {{ end }}
 {{ $preprints = sort $preprints "Date" "desc" }}
 {{ $reviews = sort $reviews "Date" "desc" }}
+{{ $conference = sort $conference "Date" "desc" }}
 {{ $original = sort $original "Date" "desc" }}
 
 <div class="mx-auto flex max-w-screen-xl">
@@ -54,6 +59,15 @@
         <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Journal Publications; Reviews, Meta-Analyses, and Perspectives</h2>
         <p class="mt-3 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Contributions to scientific statements, systematic reviews, and perspectives shaping the methodological foundations, clinical translation, education, and responsible adoption of AI in medicine. All Q1 (often D1) journals.</p>
         {{ template "pub-list" (dict "pages" $reviews "prefix" "R") }}
+      </section>
+      {{ end }}
+
+      {{/* ---- Group d: Machine Learning and Computer Vision Conference Papers (C#) ---- */}}
+      {{ if $conference }}
+      <section class="mt-14">
+        <h2 class="hb-section-title text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">Machine Learning and Computer Vision Conference Papers</h2>
+        <p class="mt-3 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Full papers at leading international conferences in machine learning (NeurIPS, ICLR, ICML) and medical imaging and computer vision (MICCAI, MIDL, SPIE).</p>
+        {{ template "pub-list" (dict "pages" $conference "prefix" "C") }}
       </section>
       {{ end }}
 
